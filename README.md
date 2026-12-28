@@ -34,4 +34,3 @@ git clone https://github.com/kadri68/physics-tools.git
 📧 التواصل
 الأستاذ محمد قادري
 Email: kadri68@gmail.com
-الهاتف: 0662692987
